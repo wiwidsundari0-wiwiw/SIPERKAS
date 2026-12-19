@@ -5,7 +5,7 @@ SIPERKAS merupakan sistem informasi berbasis web yang dirancang untuk membantu p
 
 #Fitur Sistem
 
-#1. Admin
+1. Admin
 - Login sebagai admin.
 - Dapat melihat ringkasan informasi pada dashboard.
 - Mengelola data ruangan (tambah, tampil, edit, dan hapus).
@@ -14,7 +14,7 @@ SIPERKAS merupakan sistem informasi berbasis web yang dirancang untuk membantu p
 - Mengubah status laporan.
 - Memberikan tanggapan terhadap laporan mahasiswa.
 
-#2. Mahasiswa
+2. Mahasiswa
 - Login sebagai mahasiswa.
 - Melihat informasi ruangan.
 - Mencari ruangan berdasarkan informasi yang tersedia.
@@ -55,6 +55,6 @@ Database SIPERKAS menggunakan beberapa tabel utama:
 
 SIPERKAS memiliki dua jenis pengguna:
  1. **Admin:** bertugas mengelola data ruangan, jadwal penggunaan, dan laporan.
- 2.**Mahasiswa:** dapat melihat informasi ruangan dan jadwal serta mengirim laporan.
+  2.**Mahasiswa:** dapat melihat informasi ruangan dan jadwal serta mengirim laporan.
 
  

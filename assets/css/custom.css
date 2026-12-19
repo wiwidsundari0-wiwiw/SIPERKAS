@@ -1,0 +1,42 @@
+/* Ukuran dasar seluruh halaman */
+html {
+    font-size: 12px !important;
+}
+
+body {
+    font-size: 12px !important;
+}
+
+/* Judul halaman */
+h1 {
+    font-size: 20px !important;
+}
+
+h2 {
+    font-size: 18px !important;
+}
+
+h3 {
+    font-size: 16px !important;
+}
+
+h4, h5, h6 {
+    font-size: 14px !important;
+}
+
+/* Sidebar dan navigasi */
+.app-sidebar,
+.app-sidebar a,
+.nav-sidebar,
+.nav-link {
+    font-size: 12px !important;
+}
+
+/* Tabel dan formulir */
+.table,
+.form-control,
+.form-select,
+.btn,
+label {
+    font-size: 12px !important;
+}

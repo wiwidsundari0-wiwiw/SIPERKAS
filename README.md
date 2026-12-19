@@ -55,6 +55,7 @@ Database SIPERKAS menggunakan beberapa tabel utama:
 
 SIPERKAS memiliki dua jenis pengguna:
  1. **Admin:** bertugas mengelola data ruangan, jadwal penggunaan, dan laporan.
+  
   2.**Mahasiswa:** dapat melihat informasi ruangan dan jadwal serta mengirim laporan.
 
  

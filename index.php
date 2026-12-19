@@ -108,7 +108,7 @@ if (!isset($_SESSION["admin"])) {
     }
 
     .app-sidebar .brand-text {
-        font-size: 23px;
+        
         letter-spacing: 0.5px;
     }
 
@@ -116,7 +116,6 @@ if (!isset($_SESSION["admin"])) {
         color: #D5E4EF;
         border-radius: 6px;
         margin: 2px 10px;
-        font-size: 18px;
     }
 
     .app-sidebar .nav-link.active {
@@ -137,40 +136,14 @@ if (!isset($_SESSION["admin"])) {
 
     .app-header .nav-link {
         color: #34495E;
-        font-size: 17px;
+         
     }
 
     .app-header .nav-link:hover {
         color: #2878A5;
     }
 
-    /* Ukuran tulisan */
-    body {
-        font-size: 18px;
-    }
-
-    .app-content-header h1 {
-        font-size: 32px !important;
-    }
-
-    .card-title {
-        font-size: 21px;
-        font-weight: 600;
-    }
-
-    .table {
-        font-size: 17px;
-    }
-
-    .form-control,
-    .form-select,
-    .btn {
-        font-size: 17px;
-    }
-
-    .app-footer {
-        font-size: 15px;
-    }
+    
 </style>
 
   </head>

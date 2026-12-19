@@ -79,6 +79,7 @@ if (!isset($_SESSION["admin"])) {
 
     <!--begin::Required Plugin(AdminLTE)-->
     <link rel="stylesheet" href="../assets/css/adminlte.css" />
+      <link rel="stylesheet" href="../assets/css/custom.css?v=1" />
     <!--end::Required Plugin(AdminLTE)-->
 
     <!-- jsvectormap -->

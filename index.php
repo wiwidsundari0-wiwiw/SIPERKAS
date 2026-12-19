@@ -69,6 +69,7 @@ if (!isset($_SESSION["mahasiswa"])) {
 
     <!--begin::Required Plugin(AdminLTE)-->
     <link rel="stylesheet" href="../assets/css/adminlte.css" />
+      <link rel="stylesheet" href="../assets/css/custom.css?v=1" />
     <!--end::Required Plugin(AdminLTE)-->
 
     <!-- jsvectormap -->
@@ -93,7 +94,6 @@ if (!isset($_SESSION["mahasiswa"])) {
     color: #D5E4EF;
     border-radius: 6px;
     margin: 2px 10px;
-    font-size: 18px;
     padding-top: 12px;
     padding-bottom: 12px;
 }
@@ -114,52 +114,22 @@ if (!isset($_SESSION["mahasiswa"])) {
     margin-right: 8px;
 }
 
-.app-sidebar .brand-text {
-    font-size: 23px;
-    letter-spacing: 0.5px;
-}
+ 
 
 .app-header {
     border-bottom: 1px solid #E5E9ED;
     min-height: 60px;
 }
-
 .app-header .nav-link {
     color: #34495E;
-    font-size: 17px;
 }
+ 
 
 .app-header .nav-link:hover {
     color: #2878A5;
 }
 
-body {
-    font-size: 18px;
-}
-
-.app-content-header h1 {
-    font-size: 32px !important;
-}
-
-.card-title {
-    font-size: 21px;
-    font-weight: 600;
-}
-
-.table {
-    font-size: 17px;
-}
-
-.form-control,
-.form-select,
-.btn {
-    font-size: 17px;
-}
-
-.app-footer {
-    font-size: 15px;
-}
-
+ 
 
 </style>
   </head>

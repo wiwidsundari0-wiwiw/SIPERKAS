@@ -142,6 +142,7 @@ if (isset($_POST["clogin"])) {
 
     <!--begin::Required Plugin(AdminLTE)-->
     <link rel="stylesheet" href="assets/css/adminlte.css" />
+      <link rel="stylesheet" href="assets/css/custom.css?v=1" />
     <!--end::Required Plugin(AdminLTE)-->
   </head>
   <!--end::Head-->
